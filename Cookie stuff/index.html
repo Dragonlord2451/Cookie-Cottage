@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cookie Cottage — Fresh Cookies, Baked Daily</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="site">
+
+    <!-- HEADER -->
+    <header>
+      <div class="branding">
+        <div class="logo">CC</div>
+        <div>
+          <div class="site-title">Cookie Cottage</div>
+          <div class="tagline">Small-batch • Fresh daily</div>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="location.html">Locations</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <a class="cta" href="#order">Order Now</a>
+
+      <!-- Mobile Toggle -->
+      <button id="hamburger" class="hamburger">
+        ☰
+      </button>
+    </header>
+
+    <!-- Mobile Nav Panel -->
+    <nav id="mobileNav" class="mobile-nav hidden">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="location.html">Locations</a>
+      <a href="about.html">About</a>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1>Small-batch cookies, baked fresh daily.</h1>
+        <p>Handmade in Rigby — now expanding to Rexburg!</p>
+
+        <div class="hero-actions">
+          <a class="cta" href="#menu">View Menu</a>
+          <a class="secondary" href="#locations">New Rexburg Location →</a>
+        </div>
+
+        <div class="announce">
+          <strong>Opening in Rexburg — Dec 20!</strong>
+          <small>Free cookie with first order*</small>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <img src="photos/cookie.jpg" alt="Fresh cookies">
+      </div>
+    </section>
+
+
+    <!-- MENU SECTION -->
+    <section id="menu">
+      <h2>Menu</h2>
+      <div class="menu-grid">
+
+        <div class="menu-item" data-name="Chocolate Chip" data-price="3.25">
+          <img src="photos/cchip.jpg" alt="">
+          <h3>Chocolate Chip</h3>
+          <p>Brown butter, Chocolate chips</p>
+          <button class="add">Add to Cart - $3.25</button>
+        </div>
+
+        <div class="menu-item" data-name="Oat & Honey" data-price="2.95">
+          <img src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?q=80&w=800" alt="">
+          <h3>Oat & Honey</h3>
+          <p>Sweet golden honey.</p>
+          <button class="add">Add to Cart - $2.95</button>
+        </div>
+
+        <div class="menu-item" data-name="Double Chocolate Fudge" data-price="3.50">
+          <img src="photos/banna creame.jpg" alt="">
+          <h3>Banna Creame</h3>
+          <p>Rich and gooey.</p>
+          <button class="add">Add to Cart - $3.50</button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ORDER SUMMARY -->
+    <section id="order">
+      <h2>Your Order</h2>
+      <div id="cart"></div>
+      <div id="total" class="total">Total: $0.00</div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 Cookie Cottage — All rights reserved.</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
